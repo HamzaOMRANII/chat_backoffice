@@ -37,7 +37,7 @@ src/
   lib/format.ts        dates, sizes, security-log event labels (EVENT_LABELS)
   pages/               one file per menu entry, matching a file in chat_backend/src/modules/admin/:
     DashboardPage      dashboard.ts       UsersPage, UserDetailsPage, UserContacts   users.ts, contacts.ts
-    ChatsPage          chats.ts           LiveSessions   live.ts         GroupsPage   groups.ts
+    ChatsPage          chats.ts (table and details in components/ChatTable.tsx, ChatDetails.tsx)           LiveSessions   live.ts         GroupsPage   groups.ts
     StoragePage        storage.ts         CategoriesPage categories.ts   LogsPage     logs.ts
     SettingsPage       settings.ts (minimum app version, backup download / restore)
 ```
