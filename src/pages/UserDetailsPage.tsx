@@ -4,7 +4,8 @@ import { api } from "../lib/api";
 import { ago, dateTime, EVENT_LABELS, place } from "../lib/format";
 import type { Category, UserContacts, UserDetails } from "../app/types";
 import { ContactsTable, RequestsTable } from "./UserContacts";
-import { ChatDetails, ChatTable } from "./ChatsPage";
+import { ChatDetails } from "../components/ChatDetails";
+import { ChatTable } from "../components/ChatTable";
 import type { ChatRow } from "../app/types";
 
 const BAD_EVENTS = new Set(["failed_password", "failed_code", "failed_passcode", "failed_secure_code", "locked"]);
