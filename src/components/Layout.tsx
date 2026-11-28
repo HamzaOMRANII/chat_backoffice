@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Wordmark } from "./Logo";
 
-export type Section = "dashboard" | "users" | "chats" | "groups" | "storage" | "categories" | "logs" | "settings";
+export type Section = "dashboard" | "users" | "chats" | "groups" | "storage" | "categories" | "codes" | "logs" | "settings";
 
 const LINKS: [Section, string][] = [
   ["dashboard", "Dashboard"],
@@ -10,6 +10,7 @@ const LINKS: [Section, string][] = [
   ["groups", "Groups"],
   ["storage", "Storage"],
   ["categories", "Categories"],
+  ["codes", "Codes sent"],
   ["logs", "Activity log"],
   ["settings", "Settings"],
 ];

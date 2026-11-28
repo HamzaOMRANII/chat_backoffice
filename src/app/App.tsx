@@ -6,6 +6,7 @@ import { ChatsPage } from "../pages/ChatsPage";
 import { DashboardPage } from "../pages/DashboardPage";
 import { LoginPage } from "../pages/LoginPage";
 import { LogsPage } from "../pages/LogsPage";
+import { CodesPage } from "../pages/CodesPage";
 import { UserDetailsPage } from "../pages/UserDetailsPage";
 import { UsersPage } from "../pages/UsersPage";
 import { StoragePage } from "../pages/StoragePage";
@@ -17,7 +18,15 @@ type Route = { section: Section; userId?: string };
 
 function parseHash(): Route {
   const [, section, id] = location.hash.split("/");
-  if (section === "categories" || section === "logs" || section === "chats" || section === "storage" || section === "groups" || section === "settings")
+  if (
+    section === "categories" ||
+    section === "logs" ||
+    section === "codes" ||
+    section === "chats" ||
+    section === "storage" ||
+    section === "groups" ||
+    section === "settings"
+  )
     return { section };
   if (section === "users") return { section: "users", userId: id || undefined };
   return { section: "dashboard" };
@@ -72,6 +81,7 @@ export function App() {
       ) : null}
       {route.section === "categories" ? <CategoriesPage categories={categories} reload={loadCategories} /> : null}
       {route.section === "logs" ? <LogsPage /> : null}
+      {route.section === "codes" ? <CodesPage /> : null}
       {route.section === "dashboard" ? <DashboardPage /> : null}
       {route.section === "chats" ? <ChatsPage categories={categories} /> : null}
       {route.section === "storage" ? <StoragePage /> : null}
